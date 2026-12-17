@@ -54,6 +54,17 @@ Currently unemployed, exploring Python, machine learning, and exciting new algor
   <a href="https://redis.io"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="36" height="36"></a>
 </p>
 
+### Machine learning and AI
+
+<p>
+  <a href="https://pytorch.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="36" height="36"></a>
+  <a href="https://numpy.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="36" height="36"></a>
+  <a href="https://openai.com/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/openai.svg" alt="OpenAI" title="OpenAI" width="36" height="36"></a>
+  <a href="https://www.anthropic.com/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/anthropic.svg" alt="Anthropic" title="Anthropic" width="36" height="36"></a>
+  <a href="https://www.deepseek.com/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/deepseek-color.svg" alt="DeepSeek" title="DeepSeek" width="36" height="36"></a>
+  <a href="https://qwen.ai/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/qwen-color.svg" alt="Qwen" title="Qwen" width="36" height="36"></a>
+</p>
+
 ### Cloud, infrastructure, and CI/CD
 
 <p>
@@ -62,6 +73,7 @@ Currently unemployed, exploring Python, machine learning, and exciting new algor
   <a href="https://cloud.google.com"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36"></a>
   <a href="https://firebase.google.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="36" height="36"></a>
   <a href="https://heroku.com"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/heroku/heroku-original.svg" alt="Heroku" title="Heroku" width="36" height="36"></a>
+  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36"></a>
   <a href="https://kubernetes.io"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36"></a>
   <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36"></a>
   <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36"></a>
