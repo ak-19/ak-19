@@ -1,14 +1,8 @@
 # My name is Ante
 
-[Visit my personal website](https://ante-kotarac.site/)
+I’m a software engineer with over 20 years of experience building applications and services. I’m currently exploring Python, machine learning, and algorithms.
 
-As a software engineer with over 20 years of experience, I have a strong foundation in computer science and a proven track record of delivering successful software projects. Over the past years, I have focused on building a range of applications and services.
-
-I have excellent problem-solving skills and the ability to work independently or as part of a team. I am comfortable working in agile development environments and am always looking for ways to improve processes and increase efficiency.
-
-I am passionate about staying up to date with the latest technologies and best practices, and I am always seeking out opportunities to learn and grow as a engineer.
-
-Currently unemployed, exploring Python, machine learning, and exciting new algorithms.
+I’m open to software engineering roles. You can explore my work on [my personal website](https://ante-kotarac.site/).
 
 ## Technologies I’ve worked with
 
