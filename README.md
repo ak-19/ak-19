@@ -1,5 +1,4 @@
-<h1 align="center">My name is Ante</hi>
-<h3 align="center">I'm software engineer from Split, Croatia</h3>
+# My name is Ante, and I’m a software engineer from Split, Croatia
 
 As a software engineer with over 20 years of experience, I have a strong foundation in computer science and a proven track record of delivering successful software projects. Over the past years, I have focused on building a range of applications and services.
 
@@ -9,8 +8,72 @@ I am passionate about staying up to date with the latest technologies and best p
 
 Currently unemployed, exploring Python, machine learning, and exciting new algorithms.
 
-<p align="left">
+## Technologies I’ve worked with
+
+### Languages
+
+<p>
+  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36"></a>
+  <a href="https://www.java.com"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36"></a>
+  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="36" height="36"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="36" height="36"></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36"></a>
 </p>
 
-<h3 align="left">Some of the stuff I used so far:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://circleci.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" alt="circleci" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://jasmine.github.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jasmine/jasmine-icon.svg" alt="jasmine" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+### Backend
+
+<p>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="36" height="36"></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/flask/flask-original.svg" alt="Flask" title="Flask" width="36" height="36"></a>
+  <a href="https://spring.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/spring/spring-original.svg" alt="Spring" title="Spring" width="36" height="36"></a>
+  <a href="https://dotnet.microsoft.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/dot-net/dot-net-original.svg" alt=".NET" title=".NET" width="36" height="36"></a>
+  <a href="https://nodejs.org"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="36" height="36"></a>
+  <a href="https://expressjs.com"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/express/express-original.svg" alt="Express" title="Express" width="36" height="36"></a>
+  <a href="https://nestjs.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/nestjs/nestjs-original.svg" alt="NestJS" title="NestJS" width="36" height="36"></a>
+</p>
+
+### Frontend
+
+<p>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="36" height="36"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="36" height="36"></a>
+  <a href="https://getbootstrap.com"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36"></a>
+  <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/react/react-original.svg" alt="React" title="React" width="36" height="36"></a>
+  <a href="https://redux.js.org"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/redux/redux-original.svg" alt="Redux" title="Redux" width="36" height="36"></a>
+  <a href="https://vuejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/vuejs/vuejs-original.svg" alt="Vue.js" title="Vue.js" width="36" height="36"></a>
+</p>
+
+### Databases
+
+<p>
+  <a href="https://www.postgresql.org"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36"></a>
+  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="36" height="36"></a>
+  <a href="https://www.microsoft.com/en-us/sql-server"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" title="SQL Server" width="36" height="36"></a>
+  <a href="https://www.sqlite.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="36" height="36"></a>
+  <a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="36" height="36"></a>
+  <a href="https://redis.io"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="36" height="36"></a>
+</p>
+
+### Cloud, infrastructure, and CI/CD
+
+<p>
+  <a href="https://aws.amazon.com"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" width="36" height="36"></a>
+  <a href="https://azure.microsoft.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="36" height="36"></a>
+  <a href="https://cloud.google.com"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36"></a>
+  <a href="https://firebase.google.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="36" height="36"></a>
+  <a href="https://heroku.com"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/heroku/heroku-original.svg" alt="Heroku" title="Heroku" width="36" height="36"></a>
+  <a href="https://kubernetes.io"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36"></a>
+  <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36"></a>
+  <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36"></a>
+  <a href="https://circleci.com"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/circleci/circleci-plain.svg" alt="CircleCI" title="CircleCI" width="36" height="36"></a>
+  <a href="https://www.jenkins.io"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/jenkins/jenkins-original.svg" alt="Jenkins" title="Jenkins" width="36" height="36"></a>
+</p>
+
+### Testing
+
+<p>
+  <a href="https://www.cypress.io"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/cypressio/cypressio-original.svg" alt="Cypress" title="Cypress" width="36" height="36"></a>
+  <a href="https://jasmine.github.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/jasmine/jasmine-original.svg" alt="Jasmine" title="Jasmine" width="36" height="36"></a>
+  <a href="https://jestjs.io"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/jest/jest-plain.svg" alt="Jest" title="Jest" width="36" height="36"></a>
+  <a href="https://mochajs.org"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/mocha/mocha-original.svg" alt="Mocha" title="Mocha" width="36" height="36"></a>
+</p>
