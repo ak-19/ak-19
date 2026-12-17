@@ -1,4 +1,4 @@
-# My name is Ante, and I’m a software engineer from Split, Croatia
+# My name is Ante
 
 As a software engineer with over 20 years of experience, I have a strong foundation in computer science and a proven track record of delivering successful software projects. Over the past years, I have focused on building a range of applications and services.
 
