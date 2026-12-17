@@ -1,5 +1,7 @@
 # My name is Ante
 
+[Visit my personal website](https://ante-kotarac.site/)
+
 As a software engineer with over 20 years of experience, I have a strong foundation in computer science and a proven track record of delivering successful software projects. Over the past years, I have focused on building a range of applications and services.
 
 I have excellent problem-solving skills and the ability to work independently or as part of a team. I am comfortable working in agile development environments and am always looking for ways to improve processes and increase efficiency.
